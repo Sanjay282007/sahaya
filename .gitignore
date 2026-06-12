@@ -1,0 +1,13 @@
+venv/
+.env
+*.db
+__pycache__/
+.pytest_cache/
+.streamlit/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Local data
+*.log
